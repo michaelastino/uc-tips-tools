@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gut Health Tips & Tools | Living with UC</title>
+  <meta name="description" content="Personal story and practical tools for managing ulcerative colitis symptoms alongside medical care. Not medical advice.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50: '#f0fdf4', 100: '#dcfce7', 500: '#16a34a', 600: '#15803d', 700: '#166534' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .prose p { margin-bottom: 1rem; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100 antialiased">
+
+  <!-- Nav -->
+  <nav class="sticky top-0 z-50 bg-white/90 dark:bg-gray-950/90 backdrop-blur border-b border-gray-200 dark:border-gray-800">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <span class="font-semibold tracking-tight">Gut Health Tips & Tools</span>
+      <div class="flex items-center gap-6 text-sm">
+        <a href="#story" class="hover:text-brand-600">Story</a>
+        <a href="#approach" class="hover:text-brand-600">Approach</a>
+        <a href="#products" class="hover:text-brand-600">Products</a>
+        <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" aria-label="Toggle theme">
+          <span class="dark:hidden">🌙</span>
+          <span class="hidden dark:inline">☀️</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
+    <p class="text-brand-600 font-medium mb-4">Personal experience · Not medical advice</p>
+    <h1 class="text-4xl md:text-6xl font-bold tracking-tight leading-tight mb-6">
+      Living with ulcerative colitis<br>doesn’t have to mean living in the dark.
+    </h1>
+    <p class="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-10">
+      After years of trial and error with left-sided UC, I started tracking patterns and building simple daily habits that helped me manage symptoms alongside my medication. This is the story and the tools.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#products" class="px-8 py-4 bg-brand-600 hover:bg-brand-700 text-white rounded-xl font-medium transition shadow-lg">
+        See the Tools
+      </a>
+      <a href="#story" class="px-8 py-4 border border-gray-300 dark:border-gray-700 rounded-xl font-medium hover:bg-gray-50 dark:hover:bg-gray-900 transition">
+        Read the Story
+      </a>
+    </div>
+  </header>
+
+  <!-- Story -->
+  <section id="story" class="max-w-3xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8">Who I am</h2>
+    <div class="prose text-lg leading-relaxed text-gray-700 dark:text-gray-300 space-y-4">
+      <p>I was diagnosed with left-sided ulcerative colitis as a teenager. My mother took me to doctor after doctor, including a homeopathic practitioner who recommended a low-dose remedy. It didn’t produce meaningful improvement for me.</p>
+      <p>Looking back, high school stress played a big role. I lost my father to cancer in 8th grade, and the years that followed were intense. Over time I came to see that stress, sleep, movement, and diet weren’t separate from my symptoms — they were tightly connected.</p>
+      <p>What eventually helped me manage the frequency and severity of flares was a combination of consistent stress-reduction practices (breathing techniques and Vinyasa yoga with my wife), better sleep, paying attention to food patterns, and staying on the medication my doctors prescribed (mesalamine). I work in sales, so travel, customer meetings, and high-pressure days are regular parts of life.</p>
+      <p>This site and the products I share are simply the notes and tools I use. They are not a cure or a treatment plan. Results vary widely, and nothing here replaces working with your gastroenterologist.</p>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section id="approach" class="bg-gray-50 dark:bg-gray-900 py-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-4 text-center">What helped me manage symptoms</h2>
+      <p class="text-center text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">Personal observations only. Always discuss changes with your doctor.</p>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white dark:bg-gray-950 p-6 rounded-2xl border border-gray-200 dark:border-gray-800">
+          <h3 class="font-semibold text-lg mb-3">Stress & nervous system</h3>
+          <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+            <li>• Box breathing (inspired by Wim Hof style)</li>
+            <li>• Simple anxiety-reset breathing before high-stress moments</li>
+            <li>• Vinyasa / flow yoga (started ~10 years ago with my wife)</li>
+            <li>• Regular cardio, daily dead hangs, stretch before bed</li>
+          </ul>
+        </div>
+        <div class="bg-white dark:bg-gray-950 p-6 rounded-2xl border border-gray-200 dark:border-gray-800">
+          <h3 class="font-semibold text-lg mb-3">Food patterns I noticed</h3>
+          <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+            <li>• Minimized wheat/gluten and raw nuts/seeds</li>
+            <li>• Cut black coffee (replaced with water; limited kombucha)</li>
+            <li>• Morning shake with kefir, green bananas, protein, etc.</li>
+            <li>• Fermented foods, especially sauerkraut, regularly</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 p-6 bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900 rounded-2xl text-sm">
+        <strong>Important:</strong> These are patterns from one person’s experience with left-sided UC. They are not recommendations or medical advice. What helped me may not help you. Always work with your care team.
+      </div>
+    </div>
+  </section>
+
+  <!-- Who it's for -->
+  <section class="max-w-3xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8 text-center">Who this is for</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="font-semibold text-brand-600 mb-4">This may be useful if you…</h3>
+        <ul class="space-y-3 text-gray-700 dark:text-gray-300">
+          <li>• Want a simple way to track symptoms, food, sleep, and stress</li>
+          <li>• Prefer clear “this is what worked for me” notes over vague advice</li>
+          <li>• Are looking for complementary habits alongside medical treatment</li>
+          <li>• Like practical tools you can actually use day to day</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold text-gray-500 mb-4">This is not for you if you…</h3>
+        <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+          <li>• Want a cure or something that replaces medication</li>
+          <li>• Prefer strong claims without personal-experience framing</li>
+          <li>• Are looking for individualized medical advice</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="bg-brand-50 dark:bg-gray-900 py-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-4 text-center">Products & Tools</h2>
+      <p class="text-center text-gray-600 dark:text-gray-400 mb-12">Start here. More coming.</p>
+      <div class="max-w-lg mx-auto bg-white dark:bg-gray-950 rounded-2xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm">
+        <div class="p-8">
+          <p class="text-sm text-brand-600 font-medium mb-2">Digital Download · Pay what you want</p>
+          <h3 class="text-2xl font-bold mb-3">Gut Health – UC Tips & Tools</h3>
+          <p class="text-gray-600 dark:text-gray-400 mb-6">
+            My morning shake recipe + personal notes. A concrete starting point for the habits and tracking system I use.
+          </p>
+          <a href="https://8975468455375.gumroad.com/l/kezsr" target="_blank" class="inline-block w-full text-center px-6 py-4 bg-brand-600 hover:bg-brand-700 text-white rounded-xl font-medium transition">
+            Get the Morning Shake Recipe →
+          </a>
+          <p class="text-xs text-gray-500 mt-4 text-center">Opens on Gumroad. Instant download.</p>
+        </div>
+      </div>
+      <p class="text-center text-sm text-gray-500 mt-8">More tools (tracker, habit notes, etc.) coming soon.</p>
+    </div>
+  </section>
+
+  <!-- Disclaimer -->
+  <section class="max-w-3xl mx-auto px-6 py-16">
+    <div class="bg-gray-100 dark:bg-gray-900 rounded-2xl p-8 text-sm leading-relaxed">
+      <h2 class="font-semibold text-lg mb-3">Disclaimer</h2>
+      <p>Everything on this site is based on one person’s lived experience with ulcerative colitis. It is not medical advice, does not diagnose, treat, cure, or prevent any disease, and is not a substitute for professional medical care. Always consult your physician or qualified healthcare provider before making changes to your diet, supplements, medications, or treatment plan. Individual results vary. This content is intended to complement — never replace — the care you receive from your medical team.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 dark:border-gray-800 py-12 text-center text-sm text-gray-500">
+    <p class="mb-2">Built with Bonnie (branding & marketing) and Mike (story & content).</p>
+    <p>Personal experience only. Not medical advice.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('theme-toggle');
+    const html = document.documentElement;
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      html.classList.add('dark');
+    }
+    toggle.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      localStorage.theme = html.classList.contains('dark') ? 'dark' : 'light';
+    });
+  </script>
+</body>
+</html>
